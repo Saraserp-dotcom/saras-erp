@@ -1,4 +1,4 @@
-const phoneNumber = "918542089000"; // Change this number before publishing
+const phoneNumber = "+919454496369"; // Change this number before publishing
 
 document.getElementById("themeBtn").addEventListener("click", () => {
   document.body.classList.toggle("light");
