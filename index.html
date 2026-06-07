@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SARAS ERP - Medical Billing Software</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-orb orb-one"></div>
+  <div class="bg-orb orb-two"></div>
+
+  <nav class="navbar">
+    <div class="brand">
+      <div class="logo">S</div>
+      <div>
+        <strong>SARAS ERP</strong>
+        <span>Medical Billing Software</span>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#screens">Screens</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+      <button id="themeBtn">🌙</button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-text reveal">
+      <p class="badge">Retail + Wholesale Medical ERP</p>
+      <h1>Manage sales, purchase, stock, GST and reports in one powerful software.</h1>
+      <p class="subtext">Built for medical shops, distributors and wholesalers with PDF invoice print, backup/restore, financial year support and license activation planning.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#contact">Request Demo</a>
+        <a class="btn secondary" href="#pricing">View Pricing</a>
+      </div>
+      <div class="stats">
+        <div><b data-count="6">0</b><span>Core Modules</span></div>
+        <div><b data-count="2000">0</b><span>Yearly Price ₹</span></div>
+        <div><b data-count="24">0</b><span>Support Ready</span></div>
+      </div>
+    </div>
+
+    <div class="dashboard-card reveal">
+      <div class="card-top">
+        <span></span><span></span><span></span>
+      </div>
+      <h3>Today’s Business</h3>
+      <div class="chart">
+        <i style="height:45%"></i>
+        <i style="height:70%"></i>
+        <i style="height:55%"></i>
+        <i style="height:88%"></i>
+        <i style="height:62%"></i>
+      </div>
+      <div class="mini-grid">
+        <div>Sales<br><b>₹24,800</b></div>
+        <div>Purchase<br><b>₹18,450</b></div>
+        <div>Stock<br><b>1,240</b></div>
+        <div>GST<br><b>Ready</b></div>
+      </div>
+    </div>
+  </header>
+
+  <section id="features" class="section">
+    <div class="section-title reveal">
+      <p>Features</p>
+      <h2>Everything needed for medical ERP</h2>
+    </div>
+    <div class="features">
+      <div class="feature reveal">🧾 <h3>Sales Billing</h3><p>Fast invoice entry with batch, expiry, GST and PDF print.</p></div>
+      <div class="feature reveal">📦 <h3>Purchase Entry</h3><p>Supplier details, product auto-add and smart amount calculation.</p></div>
+      <div class="feature reveal">💊 <h3>Stock Control</h3><p>Track batch-wise stock, expiry and opening/closing stock.</p></div>
+      <div class="feature reveal">📄 <h3>PDF Invoice</h3><p>Clean medical invoice layout for sale and purchase print.</p></div>
+      <div class="feature reveal">🔐 <h3>License Ready</h3><p>Designed for yearly subscription activation workflow.</p></div>
+      <div class="feature reveal">💾 <h3>Backup/Restore</h3><p>SQL backup and restore planning for safe business data.</p></div>
+    </div>
+  </section>
+
+  <section id="screens" class="section split">
+    <div class="reveal">
+      <p class="badge">Preview</p>
+      <h2>Modern dashboard style</h2>
+      <p class="subtext">This section can later show your real software screenshots after final build.</p>
+    </div>
+    <div class="slider reveal">
+      <button onclick="changeSlide(-1)">‹</button>
+      <div id="slideBox">Dashboard Preview</div>
+      <button onclick="changeSlide(1)">›</button>
+    </div>
+  </section>
+
+  <section id="pricing" class="section">
+    <div class="pricing reveal">
+      <p class="badge">Simple Pricing</p>
+      <h2>₹2000 / Year</h2>
+      <p>Best for small and medium medical retailers and wholesalers.</p>
+      <ul>
+        <li>✔ Sales, Purchase, Stock</li>
+        <li>✔ GST ready billing</li>
+        <li>✔ PDF invoice print</li>
+        <li>✔ Backup / Restore support</li>
+      </ul>
+      <a class="btn primary" href="#contact">Buy / Request Demo</a>
+    </div>
+  </section>
+
+  <section class="section faq">
+    <div class="section-title reveal">
+      <p>FAQ</p>
+      <h2>Common questions</h2>
+    </div>
+    <details class="reveal"><summary>Is this website free to host?</summary><p>Yes, this website is made for GitHub Pages free hosting.</p></details>
+    <details class="reveal"><summary>Can payment gateway be added?</summary><p>Yes, later you can add Razorpay/UPI payment links.</p></details>
+    <details class="reveal"><summary>Can customer login be added?</summary><p>Yes, but GitHub Pages needs external backend/Firebase for real login.</p></details>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="reveal">
+      <p class="badge">Contact</p>
+      <h2>Request Demo</h2>
+      <p class="subtext">Replace phone/email with your final business contact details.</p>
+    </div>
+    <form class="contact-form reveal" onsubmit="submitDemo(event)">
+      <input id="name" placeholder="Your Name" required />
+      <input id="phone" placeholder="Mobile Number" required />
+      <select id="business">
+        <option>Retail Medical Store</option>
+        <option>Wholesale Distributor</option>
+        <option>Both Retail & Wholesale</option>
+      </select>
+      <textarea id="message" placeholder="Message"></textarea>
+      <button class="btn primary" type="submit">Send on WhatsApp</button>
+    </form>
+  </section>
+
+  <a class="whatsapp" id="whatsappBtn" href="#" target="_blank">WhatsApp</a>
+  <footer>© 2026 SARAS ERP. All rights reserved.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
